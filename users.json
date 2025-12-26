@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "email": "Ali123@gmail.com",
+    "gender": "Male"
+  },
+    {
+    "id": 2,
+    "email": "Ahmed123@gmail.com",
+    "gender": "Male"
+  },
+    {
+    "id": 3,
+    "email": "Mostafa123@gmail.com",
+    "gender": "Male"
+  }
+]
